@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medical Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f8fc;
+        }
+
+        .container {
+            width: 500px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 5px;
+        }
+
+        .gender {
+            margin-bottom: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: darkgreen;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Medical Registration Form</h2>
+
+    <form>
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter Full Name" required>
+
+        <label>Date of Birth</label>
+        <input type="date" required>
+
+        <label>Gender</label>
+        <div class="gender">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+        </div>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter Mobile Number" required>
+
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter Email">
+
+        <label>Address</label>
+        <textarea rows="3" placeholder="Enter Address"></textarea>
+
+        <label>Blood Group</label>
+        <select>
+            <option>Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+        </select>
+
+        <label>Height (cm)</label>
+        <input type="number" placeholder="Enter Height">
+
+        <label>Weight (kg)</label>
+        <input type="number" placeholder="Enter Weight">
+
+        <label>Emergency Contact Name</label>
+        <input type="text" placeholder="Enter Contact Name">
+
+        <label>Emergency Contact Number</label>
+        <input type="tel" placeholder="Enter Contact Number">
+
+        <label>Known Allergies</label>
+        <textarea rows="2" placeholder="Enter Allergies (if any)"></textarea>
+
+        <label>Medical History</label>
+        <textarea rows="3" placeholder="Describe Previous Medical Conditions"></textarea>
+
+        <label>Insurance Provider</label>
+        <input type="text" placeholder="Insurance Company">
+
+        <label>Insurance Number</label>
+        <input type="text" placeholder="Insurance ID">
+
+        <label>Upload Medical Report</label>
+        <input type="file">
+
+        <input type="checkbox" required>
+        I confirm that the information provided is correct.
+
+        <br><br>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
